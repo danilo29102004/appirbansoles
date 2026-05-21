@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Urban Sales</string>
+    <string name="loading">Cargando...</string>
+    <string name="error">Error</string>
+    <string name="retry">Reintentar</string>
+    <string name="zapatillas">Zapatillas</string>
+    <string name="precio">Precio</string>
+    <string name="marca">Marca</string>
+    <string name="talla">Talla</string>
+</resources>

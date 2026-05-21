@@ -1,0 +1,47 @@
+name: UrbanSalesApp
+group: com.urbansales
+version: 1.0.0
+
+kotlin:
+  jvmTarget: 11
+  kotlincVersion: 1.9.20
+
+android:
+  namespace: com.urbansales
+  compileSdk: 34
+  minSdk: 24
+  targetSdk: 34
+
+dependencies:
+  # Compose Multiplatform
+  androidx-compose-ui: 1.5.4
+  androidx-compose-foundation: 1.5.4
+  androidx-compose-material3: 1.1.2
+  androidx-activity-compose: 1.8.0
+  androidx-lifecycle-runtime-compose: 2.6.2
+
+  # Ktor Client
+  ktor-client-core: 2.3.4
+  ktor-client-android: 2.3.4
+  ktor-client-serialization: 2.3.4
+
+  # Kotlin Serialization
+  kotlinx-serialization-json: 1.6.0
+
+  # Android Core
+  androidx-core-ktx: 1.12.0
+  androidx-appcompat: 1.6.1
+
+  # Coroutines
+  kotlinx-coroutines-core: 1.7.2
+  kotlinx-coroutines-android: 1.7.2
+
+  # Testing
+  junit: 4.13.2
+  androidx-test-ext-junit: 1.1.5
+  androidx-test-espresso-core: 3.5.1
+
+plugins:
+  kotlin-multiplatform: true
+  android: true
+  kotlin-serialization: true

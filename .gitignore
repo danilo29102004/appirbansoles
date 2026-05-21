@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+.gradle
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+local.properties
+
+# Compiled files
+bin/
+out/
+*.class
+*.jar
+*.zip
+
+# Kotlin
+*.kotlin_module
+
+# Build outputs
+intermediates/
+.externalNativeBuild
+
+# IDE
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.swp
+*.swo
+*~
+.tmp/
